@@ -1,0 +1,14 @@
+{
+  "name": "greenfield-evolution",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "text-upper-case": "^1.2.9"
+  }
+}

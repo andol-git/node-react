@@ -1,0 +1,21 @@
+{
+  "name": "vlg-services-pokedex",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "vlg-services-pokedex": "index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "inquirer": "^8.2.5",
+    "node-fetch": "^3.3.2",
+    "yargs": "^18.0.0"
+  }
+}
